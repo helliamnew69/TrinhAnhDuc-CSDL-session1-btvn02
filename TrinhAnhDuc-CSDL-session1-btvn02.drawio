@@ -1,0 +1,36 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ERD_Student_Book_Loan">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- STUDENTS -->
+        <mxCell id="2" value="STUDENTS&#xa;----------------&#xa;&lt;u&gt;studentId&lt;/u&gt; (PK)&#xa;Fullname&#xa;DateOfBirth&#xa;Class" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="220" width="240" height="150" as="geometry"/>
+        </mxCell>
+
+        <!-- BOOKS -->
+        <mxCell id="3" value="BOOKS&#xa;----------------&#xa;&lt;u&gt;bookId&lt;/u&gt; (PK)&#xa;title&#xa;publish_year" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="220" width="240" height="140" as="geometry"/>
+        </mxCell>
+
+        <!-- LOANS -->
+        <mxCell id="4" value="LOANS&#xa;----------------&#xa;&lt;u&gt;loanId&lt;/u&gt; (PK)&#xa;studentId (FK)&#xa;bookId (FK)&#xa;borrow_date&#xa;return_date" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="420" width="260" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- Edge STUDENTS -> LOANS -->
+        <mxCell id="5" value="1..N" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="2" target="4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Edge BOOKS -> LOANS -->
+        <mxCell id="6" value="1..N" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
